@@ -1,0 +1,24 @@
+# python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+
+# editores
+.vscode/
+.idea/
+
+# so
+.DS_Store
+Thumbs.db
+
+# tests
+.pytest_cache
+.coverage
+htmlcov/
+
+# db local
+*.db
+*.sqlite
+*.sqlite3
